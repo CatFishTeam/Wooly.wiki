@@ -36,3 +36,12 @@ Guillaume: le user peut les choisir, ça me semble facile à faire et évident m
 - `boat` : barque, peut être uniquement placé sur un tile `water` et peut avoir 2 états : fixe ou en mouvement continu dans une direction définie
 - `stair` : escalier ? mais franchement ça me semble chaud d'envisager des déplacements sur plusieurs étages sur les map, pareil je mettrais ça en V2 potentielle
 - `npc` : un PNJ ? genre où dans l'éditeur le joueur peut pré-programmer ses mouvements en boucle, et qui pourrait intercepter le chat s'il le croise ?
+
+
+## Propositions (pour pas salir ce qu'a fait minimus)
+
+- `chien` : PNJ qui se déplace (ou pas) avec un rayon autour de lui de cases dangereuses, genre cases rouges avec 1 de portée tout autour du chien diagonales comprises
+- `item activable` : un item qui te permet d'effectuer des actions sur la map une fois que le chat passe sur la case. exemple: un levier qui te fait apparaître un pont pour passer au dessus de l'eau
+
+- `case dangereuse` : du coup c'est une tile qui te fait recommencer le niveau (maybe avec animation sur le sprite du chat pour montrer qu'il faut pas passer ici)
+- `case boost` : une tile en mode flèche verte dans mario, qui te permet d'effectuer un déplacement plus rapidement, dans le cas des déplacements des PNJ pour les esquiver, ou bien pour donner de la vitesse afin de passer au dessus  d'un petit muret
