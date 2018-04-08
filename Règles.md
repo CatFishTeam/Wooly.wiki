@@ -15,6 +15,9 @@ Guillaume: le user peut les choisir, ça me semble facile à faire et évident m
 
 - [ ] Les différents objets existants (les objets placés au-dessus des tiles, et souvent interactifs avec le user) (voir liste ci-dessous aussi)
 
+- [ ] Les déclencheurs : j'en avais parlé vite fait, c'est un nouveau bloc drag'n'drop qui se superpose aux actions pour les "conditionner" : l'action est lue seulement si la condition du déclencheur est vraie 
+<img src="https://s7.postimg.org/91smmpul7/Capture_d_e_cran_2018-04-08_a_14.46.13.png" width="300">
+
 
 ## Idées de tiles (sprite sur le sol, la 1ère couche)
 > on peut écrire en mode `code` avant le nom de texture à lui donner dans le code source  
